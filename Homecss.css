@@ -1,0 +1,69 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: maroon;
+}
+header {
+background-color: gold;
+color: white;
+padding: 15px;
+text-align: center;
+}
+
+ nav a {
+      background: black;
+      color: white;
+      border: 2px solid #ff6600;
+      padding: 10px 20px;
+      margin: 0 10px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.4s all;
+      font-size: 16px;
+    }
+
+    .nav a:hover {
+      background: #ff6600;
+      box-shadow: 0 0 15px blue, 0 0 30px blue;
+      transform: scale(0.1);
+    }
+.logo { width: 200px;
+   height: 20;
+   display:block;
+
+}
+
+.products {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+margin: 20px;
+}
+.product {
+background: white;
+border: 1px solid #ccc;
+border-radius: 8px;
+width: 220px;
+margin: 10px;
+padding: 10px;
+text-align: center;
+}
+.product video, .product img {
+width: 100%;
+border-radius: 5px;
+}
+.product button {
+background-color: green;
+color: white;
+border: none;
+padding: 8px;
+border-radius: 5px;
+cursor: pointer;
+}
+footer {
+text-align: center;
+background-color: gold;
+color: white;
+padding: 10px;
+margin-top: 20px;
+}
